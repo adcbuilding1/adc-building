@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact - My Company</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-gradient"></div>
+    <div class="header-content">
+      <a href="index.html" class="logo-group">
+        <img src="https://lh3.googleusercontent.com/d/1VKRn6EG2rH5AnMhGvANxjTY5HeDPDr3Q" alt="American Dream Construction" class="logo-img">
+        <h1 class="logo-text">American Dream Construction</h1>
+      </a>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+    <p>Use the form below to reach out, or contact us directly:</p>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:knorton@adcbuilding.com">knorton@adcbuilding.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:(203) 819-4131">(203) 819-4131</a></p>
+    </div>
+
+    <h3>Send us a message</h3>
+    <form class="contact-form" action="mailto:knorton@adcbuilding.com" method="post" enctype="text/plain">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit" class="btn">Send</button>
+    </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year-contact"></span> My Company</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
